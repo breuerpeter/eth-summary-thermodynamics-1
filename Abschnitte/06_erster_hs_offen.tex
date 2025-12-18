@@ -1,0 +1,152 @@
+\section*{1. HS für offene Systeme}
+Massenstrom über Systemgrenze und damit verbundenen Energieströme werden in die Energiebilanz mit einbezogen.
+\smallbreak
+Stationärer Betrieb: $\sum \dot{m}_{\text{in}}=\sum \dot{m}_{\text{out}}, \frac{(\cdot)}{dt}=0$
+
+\subsection*{Massenstrombilanz}
+\begin{equation*}
+    \frac{dM_s}{dt}=\sum \dot{m}_{\text{in}}-\sum \dot{m}_{\text{out}}
+\end{equation*}
+
+\subsection*{Energiestrombilanz}
+Energiezunahme abhängig von Wärme und Arbeit sowie den Energien ein- und austretender Massen.\\
+Arbeit in zwei Komponenten unterteilt:
+\begin{itemize}
+    \item gewünschte Arbeit $W_s$ (ungebunden)\\
+    (nicht mit Massenstrom verbunden)
+    \item Einschiebeleistung $\dot{W}_\text{in}$ und Ausschiebeleistung $\dot{W}_\text{out}$ des bewegten Fluids (an Masse gebunden)
+\end{itemize}
+
+
+\begin{center}
+\boxed{
+\begin{aligned}
+    \frac{dE_s}{dt}=\dot{Q}-\dot{W}_s&+\sum \dot{m}_i(h_i+\frac{w^2_i}{2}+gz_i)\\
+    &-\sum \dot{m}_o(h_o+\frac{w^2_o}{2}+gz_o)
+\end{aligned}}
+\end{center}
+
+\begin{itemize}
+    \item Stationär, 1 Massenstrom $\rightarrow$
+\begin{equation*}
+\dot{Q}-\dot{W}_s=\dot{m}(h_o-h_i+\frac{1}{2}(w^2_o-w^2_i)+g(z_o-z_i)
+\end{equation*}
+\begin{itemize}
+    \item Isoliert $\implies\dot{Q}=0$\\
+    \item Keine Arbeit verrichtet$\implies \dot{W}_s=0$
+\end{itemize}
+\smallbreak
+\item Nützliche Beziehungen
+\begin{align*}
+    &m=\frac{V}{v}\implies\dot{m}=\frac{\dot{V}}{v}=\rho \dot{V}=\rho Aw=\frac{Aw}{v}\\
+    &\text{Ideale Gase: }\dot{m}=\frac{p\dot{V}}{RT}=\frac{pAw}{RT} 
+\end{align*}
+\end{itemize}
+
+
+
+\subsection*{1. HS für halboffenes System}
+\begin{small}
+\begin{center}
+\boxed{
+\begin{aligned}
+    m_2u_2-m_1u_1=Q-W+(m_2-m_1)(h_{\text{Tank}}+\Delta E_p+\Delta E_K)
+\end{aligned}}
+\end{center}
+\end{small}
+\begin{itemize}
+    \item Halboffenes System: Verbindung mit variablem System (z.B. Ballon)
+    \item Zustandsgrössen von Tank/Reservoir unverändert
+\end{itemize}
+
+\subsection*{Düse}
+\begin{itemize}
+    \item Verengung in einer Strömung
+    \item Enthalpie des Fluids zu $E_K$ (Beschleunigung); $U$ konst.
+\end{itemize}
+\smallbreak
+\begin{itemize}
+    \item Stationär, isoliert, $\dot{W}_s=0\rightarrow$
+\begin{align*}
+    h_i&+\frac{1}{2}w_i^2=h_a+\frac{1}{2}w_a^2\\
+    w_2&>w_1, p_2<p_1, h_2<h_1
+\end{align*}
+\item \textbf{Isentroper Düsenwirkungsgrad}
+\begin{equation*}
+    \eta_{D,s}=\frac{w_2^2}{w^2_{2,\text{max}}}\overset{\text{adiabat}}{=}\frac{h_2-h_1}{h_{2,s}-h_1}\
+\end{equation*}
+\end{itemize}
+
+
+\subsection*{Diffusor}
+\begin{itemize}
+    \item Erweiterung in einer Strömung (Düsenvorgang umgek.)
+    \item Verlangsamung des Fluids
+    \begin{align*}
+    w_2<w_1,\ p_2>p_1,\ h_2>h_1
+\end{align*}
+\end{itemize}
+
+\subsection*{Drosselelement}
+\begin{itemize}
+    \item Fluid in Drosselelement entspannt (Bsp. Ventil) (Kompressionswärmepumpen und -Kältemaschinen)
+    \begin{equation*}
+    h_1=h_2,\ p_2<p_1,\ W_{12}=0,\ Q_{12}=0
+\end{equation*}
+\end{itemize}
+
+\subsection*{Pumpe}
+\begin{itemize}
+    \item Erzeugung Massenstrom (bei möglichst geringem Druckanstieg) durch Arbeitsaufwand
+    \smallbreak
+    \item Isentrop, inkompressibel $\rightarrow$
+    $h_{2,s}-h_1=v\Delta p$\\
+    Stationär $\rightarrow\ \dot{W}_S-\dot{Q}=\dot{m}\cdot(h_\text{in}-h_\text{out})$
+\end{itemize}
+
+
+
+\subsection*{Kompressor/Verdichter}
+\begin{itemize}
+    \item Druckerhöhung des Fluids durch Arbeitsaufwand
+    \smallbreak
+    \item \textbf{Isentroper Verdichterwirkungsgrad}\\
+    Vergleich der minimal aufzuwendenden Arbeit (isentrop) mit realer Arbeit
+\begin{equation*}
+    \eta_{V,s}=\frac{w^2_{2,\text{max}}}{w_2^2}=\frac{h_{2,s}-h_1}{h_2-h_1}
+\end{equation*}
+\end{itemize}
+\smallbreak
+
+\vfill\null
+\columnbreak
+
+\subsection*{Wärmetauscher/Verdampfer/Kondensator}
+\begin{itemize}
+    \item Wärme mittels Durchströmung aufgenommen ($\dot{Q}>0$) oder abgegeben ($\dot{Q}<0$)
+\smallbreak
+    \item Stationär (Systemgrenze: ein Massenstrom), $\dot{W}=0\rightarrow$
+\begin{align*}
+    \dot{Q}=\dot{m}(h_\text{out}-h_\text{in})
+\end{align*}
+    \item Stationär, $\dot{Q}=0$ (Bsp. Gegenstrom-Wärmetauscher; Systemgrenze: beide Massenströme) $\rightarrow$
+\begin{align*}
+0=\dot{m}_1(h_\text{out,1}-h_\text{in,1})+\dot{m}_3(h_\text{out,2}-h_\text{in,2})
+\end{align*}
+\end{itemize}
+
+\subsection*{Turbine}
+\begin{itemize}
+    \item Gas von hohem Druckniveau auf tiefes ($\dot{W}>0$)
+    \smallbreak
+\item $\dot{E}=0, E_P=0\rightarrow$
+\begin{equation*}
+    \dot{W}_S=\dot{Q}+\dot{m}\left(h_1+\frac{w_1^2}{2}\right)-\dot{m}\left(h_2+\frac{w_2^2}{2}\right)
+\end{equation*}
+(Enthalpie tabelliert, 2. Zustand evtl. im Zweiphasengebiet)\\
+\item \textbf{Isentroper Turbinenwirkungsgrad}
+\begin{equation*}
+    \eta_{T,s}=\frac{\dot{W}}{\dot{W}_{\text{rev}}}\overset{\text{adiabat}}{=}\frac{h_1-h_2}{h_1-h_{2,s}}
+\end{equation*}
+\end{itemize}
+\smallbreak

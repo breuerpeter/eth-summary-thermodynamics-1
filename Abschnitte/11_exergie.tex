@@ -1,0 +1,171 @@
+\section*{Exergie}
+\begin{itemize}
+    \item Mass für vorhandene Arbeitsmöglichkeit der Energie
+    \item Anteil des Energieinhaltes eines Systems, der maximal mittels eines reversiblen Prozesses in Arbeit umgewandelt werden kann (bis GGW mit Umgebung)
+    \item Exergie eines isolierten Systems kann nur abnehmen.
+\end{itemize}
+\smallbreak
+\textbf{Anergie}: Energieanteil, der nach Erreichen des Gleichgewichtes mit der Umgebung im System zurückbleibt und nicht mehr in Arbeit umgewandelt werden kann.
+
+\subsubsection*{Exergieverlust - Guoy-Stodola Theorem}
+Die verlorene Arbeitsmöglichkeit ist die Differenz zwischen der maximal möglichen und der effektiv vorhandenen Arbeitsleistung. Die maximal verlorene Arbeit kann als Exergieverlust betrachtet werden.
+\begin{equation*}
+    E_{x,\text{rev}}-E_{x}=E_{x,V}=T_0\cdot S_\text{erz}=W_\text{Verlust}=W_\text{rev}-W
+\end{equation*}
+
+\subsection*{Exergiebilanz für geschlossene Systeme}
+\begin{center}
+    \begin{small}
+    \boxed{\begin{aligned}
+    \Delta E_x=\underbrace{\int \left(1-\frac{T_0}{T_G}\right)\delta Q}_{\substack{E_{x,Q}}}-\underbrace{(W-p_0\Delta V)}_{\substack{E_{x,W}}}-\underbrace{T_0\cdot S_{\text{erz}}}_{\substack{E_{x,V}}}
+\end{aligned}}
+    \end{small}
+\end{center}
+
+$(T_0,p_0)$ ist Umgebungszustand (i.d.R. $p_0=1$ bar)
+\smallbreak
+\begin{itemize}
+    \item Stationär $\rightarrow\Delta E_x=0$
+    \item Reversibel $\rightarrow E_{x,V}=T_0\cdot S_{\text{erz}}=0$
+    \item Keine Arbeit $\rightarrow E_{x,W}=(W-p_0\Delta v)=0$
+\end{itemize}
+\begin{small}
+\begin{align*}
+    &\int \left(1-\frac{T_0}{T_G}\right)\delta Q=Q_{12}-T_0\cdot\Delta S
+\end{align*}
+\end{small}
+
+\subsubsection*{Exergie - geschlossenes System}
+\begin{center}
+    \begin{small}
+    \boxed{\begin{aligned}
+    E_x=U-U_0+p_0(V-V_0)-T_0(S-S_0)+E_K+E_P
+\end{aligned}}
+    \end{small}
+\end{center}
+
+\subsubsection*{Exergiedifferenz - geschlossenes System}
+\begin{center}
+    \begin{small}
+    \boxed{\begin{aligned}
+    \Delta E_x&=E_{x,2}-E_{x,1}=\Delta U+p_0\Delta V-T_0\Delta S+\Delta E_K+\Delta E_P
+\end{aligned}}
+    \end{small}
+\end{center}
+
+\vfill\null
+\columnbreak
+
+\subsubsection*{Exergieänderungsgeschwindigkeit}
+\begin{center}
+    \begin{small}
+    \boxed{\begin{aligned}
+    \dot{E}_x=\sum \dot{Q}_i\left(1-\frac{T_0}{T_i}\right)-\left(\dot{W}-p_0\frac{dV}{dt}\right)-T_0\cdot \dot{S}_\text{erz}
+\end{aligned}}
+    \end{small}
+\end{center}
+\begin{itemize}
+    \item Guoy-Stodola: $-\dot{E}_{x,\text{irr}}=E_{x,V}=T_0\cdot S_\text{erz}$
+    \item Stationär, keine Arbeit (Wärmeübergang) $\rightarrow$
+    \begin{equation*}
+        \dot{E}_{x,V}=T_0\cdot\dot{S}_\text{erz}=\sum\left(1-\frac{T_0}{T_i}\right)\dot{Q}_i=\dot{Q}\left(\frac{T_0}{T_1}-\frac{T_0}{T_2}\right)
+    \end{equation*}
+\end{itemize}
+
+\subsection*{Exergiebilanz für offene Systeme}
+\begin{center}
+\boxed{
+\begin{aligned}
+    \dot{E}_x&=\sum\dot{m}_\text{in}\cdot e_{x,\text{str,in}}-\sum\dot{m}_\text{out}\cdot e_{x,\text{str,out}}\\
+    &-(\dot{W}_S-p_0\frac{dV}{dt})+\sum\dot{Q}_i\left(1-\frac{T_0}{T_i}\right)-T_0\cdot \dot{S}_\text{erz}
+\end{aligned}}
+\end{center}
+
+\begin{itemize}
+    \item Reversibel $\rightarrow T_0\cdot \dot{S}_\text{erz}=0$
+    \item Stationär ($\dot{E}_x=0$), 1 Massenstrom $\rightarrow$
+    \begin{align*}
+        &\sum\dot{Q}_i\left(1-\frac{T_0}{T_i}\right)-\dot{W}_S-T_0\cdot \dot{S}_\text{erz}\\
+        &=\dot{m}(h_2-h_1-T_0(s_2-s_1)+\Delta E_K+\Delta E_P)\\
+        &=\dot{E}_{x,\text{str,out}}-\dot{E}_{x,\text{str,in}}
+    \end{align*}
+    \item Stationär, adiabat, keine Leistung $\rightarrow$
+    \begin{equation*}
+        \dot{E}_{x,V}=T_0\cdot\dot{S}_\text{erz}=\sum_i \dot{m}_i (e_{x,\text{str,i,in}}-e_{x,\text{str,i,out}})
+    \end{equation*}
+    \end{itemize}
+    \smallbreak
+    
+
+
+\subsubsection*{Exergie - offenes System}
+\begin{center}
+\boxed{
+\begin{aligned}
+    \dot{E}_{x,\text{str}}=\dot{m}\cdot e_{x,\text{str}}=\dot{m}\left[(h-h_0)-T_0(s-s_0)+e_k+e_p\right]
+\end{aligned}}
+\end{center}
+
+\subsubsection*{Exergiedifferenz - offenes System}
+
+\begin{center}
+\boxed{
+\begin{aligned}
+    \Delta\dot{E}_{x,\text{str}}&=\dot{E}_{x,\text{str,2}}-\dot{E}_{x,\text{str,1}}
+\end{aligned}}
+\end{center}
+\begin{itemize}
+    \item Stationär $\rightarrow\dot{m}\left[(h_2-h_1)-T_0(s_2-s_1)+\Delta e_k+\Delta e_p\right]$
+\end{itemize}
+
+\vfill\null
+\columnbreak
+
+\subsection*{Exergetische Wirkungsgrad}
+\begin{itemize}
+    \item $\epsilon$ bewertet die quantitative Nutzung der Exergie (und damit die qualitative Nutzung der Energie)
+    \item i.A. $(T_N-T_0)\uparrow,(T_Q-T_N)\downarrow$ führt zu $\epsilon\uparrow$
+    \item $\epsilon\rightarrow\eta$ führt zu $E_{x,V}\rightarrow 0$\\
+    \item $T_N\rightarrow T_Q$ führt zu $S_\text{erz}\rightarrow 0$ oder $T_0\rightarrow 0$
+\end{itemize}
+\smallbreak
+\begin{center}
+\boxed{
+\begin{aligned}
+    \epsilon=\frac{\text{gen. Exergiestrom}}{\text{zugef. Exergiestrom}}\overset{\text{Wärmeströme}}{=}\frac{\dot{Q}_N\cdot\left(1-\frac{T_0}{T_N}\right)}{\dot{Q}_Q\cdot\left(1-\frac{T_0}{T_Q}\right)}
+\end{aligned}}
+\end{center}
+Indizes: $Q$: Quelle, $N$: Nutz, $0$: Umgebung
+
+\subsection*{Exergetische Wirkungsgrad: Beispiele}
+\begin{itemize}
+    \item Offenes System mit Leistung
+    \begin{equation*}
+        \epsilon=\frac{\dot{E}_{x,N}}{\dot{m}(e_{x,\text{str,1}}-e_{x,\text{str,2}})}=\frac{\dot{E}_{x,N}}{\dot{E}_{x,N}+T_0\cdot S_\text{erz}}
+    \end{equation*}
+    \begin{itemize}
+        \item Nutzung der Abwärme $\dot{E}_{x,N}=\dot{Q}_A\cdot\left(1-\frac{T_0}{T_A}\right)+\dot{W}_S$
+        \item keine Nutzung der Abwärme $\dot{E}_{x,N}=\dot{W}_S$
+    \end{itemize}
+    \smallbreak
+    \item Turbine
+    \begin{equation*}
+        \epsilon=\frac{\dot{W}_S}{\dot{m}(e_{x,\text{str,1}}-e_{x,\text{str,2}})}=\frac{\dot{W}_S}{\dot{W}_S+T_0\cdot S_\text{erz}}
+    \end{equation*}
+    \item Pumpe/Kompressor
+            \begin{align*}
+                \epsilon&=\frac{\dot{m}(e_{x,\text{str,1}}-e_{x,\text{str,2}})}{\dot{W}_\text{invest}}=\frac{\dot{W}_\text{invest}-E_{x,V}}{\dot{W}_\text{invest}}\\
+            &=\frac{-\dot{W}_S-T_0\cdot S_\text{erz}}{-\dot{W}_S}\overset{Q_\text{Verlust}=0}{=}\frac{(h_2-h_1)-T_0(s_2-s_1)}{h_2-h_1}
+            \end{align*}
+    \item Wärmetauscher
+    \begin{itemize}
+        \item ohne Vermischung 
+        \begin{equation*}
+            \epsilon=\frac{\dot{m}_C(e_{x,\text{str,C,out}}-e_{x,\text{str,C,in}})}{\dot{m}_H(e_{x,\text{str,H,out}}-e_{x,\text{str,H,in}})}
+        \end{equation*}
+        \item mit Vermischung
+        \begin{equation*}
+            \epsilon=\frac{\dot{m}_{C,i}(e_{x,\text{str,C,out}}-e_{x,\text{str,C,in}})}{\dot{m}_{H,i}(e_{x,\text{str,H,out}}-e_{x,\text{str,H,in}})}
+        \end{equation*}
+    \end{itemize}
+\end{itemize}

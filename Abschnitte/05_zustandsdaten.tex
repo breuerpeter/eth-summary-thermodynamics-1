@@ -1,0 +1,37 @@
+\section*{Thermodynamische Zustandsdaten}
+\begin{itemize}
+    \item \textbf{Enthalpie} (Wärmefunktion) $H=U+pV,\ h=\frac{h}{M}u+pv$\\
+    wobei $pV$ der benötigten Arbeit entspricht, um das Volumen V des Systems gegen die Wirkung des Aussendrucks $p$ aufzuspannen
+    \item \textbf{Verdampfungsenthalpie} $h_{fg}=h_g-h_f$ nötige Energie, um ein Fluid unter konst. Druck und Temperatur gasförmig zu machen
+    \item \textbf{Wärmemenge} $Q=mc\Delta T$\\(Grundgleichung der Kalorik)
+    \item \textbf{spezifische Wärmekapazität} $c$\\
+    nötige Energie, um $1\ kg$ um $1\ K$ zu erwärmen\\
+\begin{itemize}
+    \item \textbf{isochore Wärmekapazität} $c_v$\\
+    (Wärmezufuhr bei konstantem Volumen)\\
+    $u=u(T,v)\rightarrow du=\left(\frac{\partial{u}}{\partial{T}}\right)_vdT+\left(\frac{\partial{u}}{\partial{v}}\right)_Tdv$\\
+    $\implies du=c_vdT$ wenn $dv=0,\ c_v:\left[\frac{kJ}{kgK}\right]$
+    \begin{center}
+    \boxed{
+    \begin{aligned}
+        \Delta u=\int_{T_1}^{T_2} c_v(T)\cdot dT\approx c_v\left(\frac{T_1+T_2}{2}\right)\Delta T
+    \end{aligned}}
+    \end{center}
+    (Wärmekapazitäten aus Tabelle bei mittlerer Temperatur auslesen)
+    \item \textbf{isobare Wärmekapazität} $c_p$\\
+    (Wärmezufuhr bei konstantem Druck)\\
+    $h=h(T,p)\rightarrow du=\left(\frac{\partial{h}}{\partial{T}}\right)_pdT+\left(\frac{\partial{h}}{\partial{p}}\right)_Tdp$\\
+    $\implies dh=c_pdT$ wenn $dp=0,\ c_p:\left[\frac{kJ}{kgK}\right]$
+    \begin{center}
+    \boxed{
+    \begin{aligned}
+        \Delta h=\int_{T_1}^{T_2} c_p(T)dT
+    \end{aligned}}
+    \end{center}
+\end{itemize}
+
+\item Allgemein: $c_p=c_v+R,\ \kappa (T)=\frac{c_p(T)}{c_v(T)}$\\
+\item Inkompressible Medien: $c_p=c_v=c=\text{konst.}$\\
+(Wasser ist bis 25 bar inkompressibel)\\
+\item Perfekte Gase: $c_p=\text{konst.},\ c_v=\text{konst.}$
+\end{itemize}

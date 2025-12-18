@@ -1,0 +1,65 @@
+\section*{1. Hauptsatz}
+Energie im System $E=E_k+E_p+U$ konstant
+\smallbreak
+\begin{center}
+{\boxed{\begin{aligned}
+    \Delta E=\underbrace{\Delta E_k+\Delta E_p}_{\substack{\text{oft vernachlässigbar}}}+\Delta U=Q-W
+\end{aligned}}}
+\end{center}
+
+\subsubsection*{1. HS als Leistungsbilanz}
+\begin{gather*}
+    \frac{dE}{dt}=\dot{Q}-\dot{W},\ \frac{dU}{dt}=mc\frac{dT}{dt}\\
+    U(T_2)-U(T_1)=m\int_{T_1}^{T_2} c(T)\ dT
+\end{gather*}
+
+
+\subsubsection*{Kreisprozesse}
+\begin{equation*}
+    \Delta E=\Delta U=0\implies Q_{\text{KP}}=W_{\text{KP}}
+\end{equation*}
+(Zustandsgrössen nach Kreisprozess unverändert)
+\smallbreak
+$W>0$ falls rechtslaufend\\
+$W<0$ falls linkslaufend
+
+\subsection*{Die $pvT$ Beziehung}
+\includegraphics[scale=0.35]{Grafiken/image01.PNG}
+\includegraphics[scale=0.35]{Grafiken/image02.PNG}
+\begin{itemize}
+    \item Triple-Linie: alle 3 Aggregatszustände zugleich
+    \item Nassdampfgebiet: Wasser und Dampf zugleich
+\end{itemize}
+
+\subsubsection*{Dampfmassenanteil}
+Prozentualer Anteil Dampf im Nassdampfgebiet:
+\smallbreak
+\begin{center}
+\boxed{\begin{aligned}
+    x=\frac{v_x-v_f}{v_g-v_f}=\frac{u_x-u_f}{u_g-u_f}=\frac{m_x-m_f}{m_g-m_f}\\
+    \implies v_x(x,T)=v_f(T)+x\cdot \left(v_g(T)-v_f(T)\right)
+\end{aligned}}
+\end{center}
+
+\subsubsection*{Lineare Interpolation}
+\begin{center}
+\boxed{\begin{aligned}
+    y=y_1+\frac{y_2-y_1}{x_2-x_1}(x-x_1)
+\end{aligned}}
+\end{center}
+
+\subsection*{Ideale Gasgleichung}
+
+\begin{center}
+\boxed{\begin{aligned}
+    pv=RT,\ pV=mRT,\ pV=n\overline{R}T, p=\rho RT
+\end{aligned}}
+\end{center}
+\begin{equation*}
+    \rho =\frac{1}{v},\ R=\frac{\overline{R}}{M},\ U=U(T),\ c_p-c_v=R
+\end{equation*}
+\smallbreak
+Beim Arbeiten mit Einheiten der tabellierten Werte:\\
+\begin{equation*}
+  \text{z.B. }  m=\frac{MpV}{R\overline{T}}\div 1000,\ V=\frac{m\overline{R}T}{Mp}\cdot 1000
+\end{equation*}

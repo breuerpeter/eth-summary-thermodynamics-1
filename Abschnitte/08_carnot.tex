@@ -1,0 +1,70 @@
+\section*{Carnot Kreisprozess}
+Idealisierter, reversibler Kreisprozess um die theoretisch max. umsetzbare Wärmemenge in Arbeit zu definieren.
+\smallbreak
+\begin{center}
+    \includegraphics[scale=1.4]{Grafiken/carnot.jpg}
+\end{center}
+
+\begin{itemize}
+    \item $1\rightarrow 2$: Isotherme Kompr. $(W_{12}<0, Q_{K}<0$ bei $T_K$)
+    \item $2\rightarrow 3$: Adiabate Kompr. $(W_{23}<0, S=$ konst.)
+    \item $3\rightarrow 4$: Isotherme Expansion $(W_{34}>0, Q_H>0$ bei $T_H)$
+    \item $4\rightarrow 1$: Isotherme Expansion $(W_{41}>0, S=$ konst.)
+\end{itemize}
+
+\subsubsection*{Kraftmaschine}
+\begin{itemize}
+    \item Carnotprozess im UZS (Nettoarbeit $>0$)
+    \item Wärme aus $T_H$ und Abwärme an $T_K$
+    \item $W_{KP}=Q_\text{zu}-Q_\text{ab}$
+\smallbreak
+\begin{itemize}
+    \item $1\rightarrow 2$: $W_{12}=p_1V_1\cdot \text{ln}\left(V_2/V_1\right)=Q_{34}$
+    \item $2\rightarrow 3$: $W_{23}=m(u_2-u_3), Q_{23}=0$
+    \item $3\rightarrow 4$: $W_{34}=p_3V_3\cdot \text{ln}\left(V_4/V_3\right)=Q_{34}$
+    \item $4\rightarrow 1$: $W_{41}=m(u_4-u_1), Q_{41}=0$
+\end{itemize}
+\end{itemize}
+
+\subsubsection*{Kältemaschine/Wärmepumpe}
+\begin{itemize}
+    \item Carnotprozess im Gegen-UZS (Nettoarbeit $<0$)
+    \item Wärme aus $T_K$ an $T_H$
+    \item $-W_{KP}=Q_\text{zu}-Q_\text{ab}$
+\smallbreak
+\begin{itemize}
+    \item $1\rightarrow 2$: $W_{12}=m(u_1-u_2), Q_{12}=0$
+    \item $2\rightarrow 3$: $W_{23}=p_2V_2\cdot \text{ln}\left(V_3/V_2\right)=Q_{23}$
+    \item $3\rightarrow 4$: $W_{34}=m(u_3-u_4), Q_{34}=0$
+    \item $4\rightarrow 1$: $W_{41}=p_4V_4\cdot \text{ln}\left(V_1/V_4\right)=Q_{41}$
+\end{itemize}
+\end{itemize}
+\smallbreak
+Wobei Zustand 1 = Zustand 3 (Bild),\\ 2 = 2 (Bild), 3 = 1 (Bild), 4 = 4 (Bild)
+\smallbreak
+\textbf{Kältemaschine}:\\
+Nutzen ist aus $T_K$ abgeführte Wärme
+\begin{itemize}
+    \item Leistungszahl: (Nutzwärme $\div$ Arbeitsaufwand)
+    \begin{center}
+    \boxed{
+\begin{aligned}
+    \epsilon_K=\frac{Q_{ab}}{-W_S}=\frac{Q_K}{-W_\text{netto}}=\frac{Q_K}{Q_H-Q_K}
+\end{aligned}}
+\end{center}
+    \item Reversibel $\rightarrow\epsilon_K=\epsilon_{K,\text{max}}=\frac{T_K}{T_H-T_K}$
+\end{itemize}
+\smallbreak
+\textbf{Wärmepumpe}:\\
+Nutzen ist nach $T_H$ zugeführte Wärme\\
+\begin{itemize}
+    \item Leistungszahl
+    \begin{center}
+    \boxed{
+\begin{aligned}
+    \epsilon_W=\frac{Q_{zu}}{-W_S}=\frac{Q_H}{-W_\text{netto}}=\frac{Q_H}{Q_H-Q_K}
+\end{aligned}}
+\end{center}
+    \item Reversibel $\rightarrow$ $\epsilon_W=\epsilon_{W,\text{max}}=1+\frac{T_K}{T_H-T_K}=1+\epsilon_K$
+\end{itemize}
+\smallbreak

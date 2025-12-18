@@ -1,0 +1,145 @@
+\section*{Entropie}
+\begin{itemize}
+    \item Entropie $S$: Mass für Unordnung/Irreversibilität
+    \item Prozess wird spontan immer in Richtung zunehmender Entropie ablaufen
+    \item Isentrop: $dS=0$ (adiabat und reversibel)
+\end{itemize}
+\smallbreak
+
+
+\subsection*{$T$-$S$ Diagramm}
+\includegraphics[scale=0.3]{Grafiken/tsdiagram.PNG}
+\includegraphics[scale=0.35]{Grafiken/ts_ideal.PNG}
+
+\subsection*{$H$-$S$ (Mollier) Diagramm}
+\includegraphics[scale=0.28]{Grafiken/hsdiagram.PNG}
+\includegraphics[scale=0.32]{Grafiken/hs_ideal.PNG}
+
+
+\subsection*{$TdS$ Gleichungen}
+Zusammenfassung der Beziehungen der verschiedenen thermodynamischen Grössen.
+\begin{center}
+    \boxed{
+    \begin{aligned}
+    T\cdot ds&=du+p\cdot dv\\
+    T\cdot ds&=dh-v\cdot dp\\
+\end{aligned}}
+\end{center}
+\begin{itemize}
+    \item \textbf{Verdampfung/Kondensation}:\\
+($p=$ konst., $T=$ konst.) $\implies T\cdot ds=dh$
+    \item \textbf{Inkompressible Stoffe}:\\
+$v,c=$ konst. $\implies ds=dU=\int c\cdot\frac{1}{T} dT=c\cdot \text{ln}\frac{T_2}{T_1}$
+\item \textbf{Ideale Gase}:\\
+$du=c_v(T)dT,\ pv=RT\implies ds=c_v(T)\cdot \frac{dT}{T}+R\cdot\frac{dv}{v}$\\
+$ds=c_p(T)\cdot\frac{dT}{T}+R\cdot\frac{dp}{p}$
+\end{itemize}
+
+
+\subsection*{Clausius Ungleichung}
+\vspace{0.2cm}
+\begin{equation*}
+    \oint \frac{\delta Q}{T_G}=\frac{Q_H}{T_H}-\frac{Q_C}{T_C}\leq 0\overset{\text{reversibel}}{=}\Delta S_\text{zu}-\Delta S_\text{ab}=0
+\end{equation*}
+(Umlaufintegral über Kreisprozess)
+
+\subsection*{Entropieänderung - Ideale Gase}
+\smallbreak
+\begin{itemize}
+    \item Luft (TAB A-22)
+\begin{center}
+    \boxed{\begin{aligned}
+s(T_2,p_2)-s(T_1,p_1)=s^0(T_2)-s^0(T_1)-R\cdot\text{ln}\left(\frac{p_2}{p_1}\right)
+\end{aligned}}
+\end{center}
+Merke: bei isothermen Prozessen ist $\Delta s^0=0$
+\smallbreak
+    \item Andere Gase (TAB A-23ff)
+\begin{center}
+    \boxed{\begin{aligned}
+\overline{s}(T_2,p_2)-\overline{s}(T_1,p_1)=\overline{s}^0(T_2)-\overline{s}^0(T_1)-\overline{R}\cdot \left(\frac{p_2}{p_1}\right) 
+\end{aligned}}
+\end{center}
+
+$c=$ konst. $\implies s^0(T,p)=c_p(T)\cdot\text{ln}\left(\frac{T}{T_0}\right)$:
+\begin{align*}
+    s_2-s_1&=c_p\cdot\text{ln}\left(\frac{T_2}{T_1}\right)-R\cdot\text{ln}\left(\frac{p_2}{p_1}\right)\\
+    s_2-s_1&=c_v\cdot\text{ln}\left(\frac{T_2}{T_1}\right)-R\cdot\text{ln}\left(\frac{v_2}{v_1}\right)
+\end{align*}
+\end{itemize}
+\vspace{0.2cm}
+
+\subsection*{Isentrope Prozesse - Ideale Gase}
+\begin{center}
+    \boxed{
+    \begin{aligned}
+    &\kappa=\frac{c_p}{c_v}\\
+    &c_p=c_v+R \implies c_p=R\cdot\frac{\kappa}{\kappa -1}\\
+    &c_v=R\cdot\frac{1}{\kappa -1}\\
+    &\frac{T_2}{T_1}=\left(\frac{p_2}{p_1}\right)^{\frac{\kappa -1}{\kappa}}=\left(\frac{v_2}{v_1}\right)^{1-\kappa}
+\end{aligned}}
+\end{center}
+\smallbreak
+
+\vfill\null
+\columnbreak
+
+\subsection*{Entropiebilanz für geschlossene Systeme}
+\begin{center}
+    \boxed{
+    \begin{aligned}
+    S_{\text{erz}}&=\Delta S-\sum\frac{Q}{T_G}\\
+    \dot{S}_{\text{erz}}&=\dot{S}-\sum\frac{\dot{Q}}{T_G}
+\end{aligned}}
+\end{center}
+($T_G$ ist Temperatur an Grenze der Wärmeübertragung)
+\smallbreak
+\begin{itemize}
+    \item Stationär $\rightarrow\Delta S=0$
+    \item Kreisprozess $\rightarrow\Delta S=0$ aber i.A. $S_{\text{erz}}\neq0$
+    \item Reversibel $\rightarrow S_{\text{erz}}=0$
+\end{itemize}
+
+\subsection*{Entropiebilanz für offene Systeme}
+\begin{center}
+    \boxed{
+    \begin{aligned}
+    \underbrace{\dot{S}_{\text{erz}}}_{\substack{\text{1}}}=\underbrace{\dot{S}}_{\substack{\text{2}}}-\underbrace{\sum\frac{\dot{Q}}{T_G}}_{\substack{\text{3}}}+\underbrace{\sum\dot{m}_{\text{out}}s_{\text{out}}}_{\substack{\text{4}}}-\underbrace{\sum\dot{m}_{\text{in}}s_{\text{in}}}_{\substack{\text{4}}}
+\end{aligned}}
+\end{center}
+\begin{enumerate}
+    \item Erzeugungsrate im System (intrinsisch)
+    \item Zunahme Entropie des Systems
+    \item Entropietransp. über Systemgrenze per Wärmetransfer
+    \item Mit Massse austretender Entropiestrom
+    \item Mit Masse eintretender Entropiestrom
+\end{enumerate}
+\smallbreak
+\begin{itemize}
+    \item Stationär, 1 Massenstrom $\rightarrow$
+    \begin{equation*}
+        \dot{S}_{\text{erz}}=-\sum\frac{\dot{Q}}{T_G}+\dot{m}(s_{\text{out}}-s_{\text{in}})
+    \end{equation*}
+    \item Stationär, 1 Massenstrom, intern reversibel $(\dot{S}_{\text{erz}}=0)\rightarrow$
+    \begin{align*}
+        \frac{\dot{Q}_\text{rev}}{\dot{m}}=T_G(s_{\text{out}}-s_{\text{in}})\overset{\text{TdS}}{=}(h_{\text{out}}-h_{\text{in}})-\int_1^2 v\cdot dp\\
+         \frac{\dot{W}_{\text{rev}}}{\dot{m}}=-\int_1^2 v\cdot dp-\frac{w^2_2-w^2_1}{2}-g(z_2-z_1)
+    \end{align*}
+    Berechnung von $\int v\cdot dp$ mit $p\cdot v^n=$ konst.
+    \begin{itemize}
+        \item $n=1$ (isotherm): $p_1v_1\cdot\text{ln}\left(\frac{p_2}{p_1}\right)\overset{\text{id. Gas}}{=}RT_1\cdot\text{ln}\left(\frac{p_2}{p_1}\right)$
+        \item $n\neq 1$: $\frac{n}{n-1}(p_2v_2-p_1v_1)\overset{\text{id. Gas}}{=}\frac{n}{n-1}R(T_2-T_1)$
+    \end{itemize}
+    \smallbreak
+    Düse/Diffusor: mit $W_{\text{rev}}=0$ folgt Bernoulli
+    \begin{small}
+    \begin{align*}
+        \int_1^2 v\cdot dp+\frac{w^2_2-w^2_1}{2}-g(z_2-z_1)=0
+    \end{align*}
+    \end{small}
+    Isotherm:
+    \begin{equation*}
+    \frac{\dot{W}_{\text{rev}}}{\dot{m}}=T(\Delta s)-(p_2\frac{\dot{V}_2}{\dot{m}}-p_1\frac{\dot{V}_1}{\dot{m}})-\frac{w^2_2-w^2_1}{2}-g(\Delta z)
+    \end{equation*}
+\end{itemize}
+\smallbreak

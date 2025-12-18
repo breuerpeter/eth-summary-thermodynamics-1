@@ -1,0 +1,147 @@
+\documentclass[fontsize=9pt]{scrartcl}
+
+%--Packages
+\usepackage[utf8]{inputenc}
+\usepackage[german]{babel}
+\usepackage[a4paper, landscape, margin=1.8cm]{geometry}
+\usepackage{fancyhdr}
+\usepackage{multicol}
+\usepackage{xcolor}
+\usepackage{ragged2e}
+\usepackage{amsmath,amssymb}
+\usepackage{setspace}
+\usepackage{titlesec}
+\usepackage{color}
+\usepackage{framed, color}
+\usepackage{sectsty}
+\usepackage{enumitem}
+\usepackage{tikz}
+\usepackage{graphicx}
+\graphicspath{ {./Graphics/} }
+\usepackage{pdfpages}
+\usepackage{wrapfig}
+
+\setlength{\parindent}{0cm}
+
+\titlespacing*{\section}
+{0pt}{0.5 ex}{0.5 ex}
+\titlespacing*{\subsection}
+{0pt}{0.5 ex}{0.5 ex}
+\titlespacing*{\subsubsection}
+{0pt}{1 ex}{1 ex}
+
+\setitemize{leftmargin=*}\itemsep0pt 
+\setenumerate{leftmargin=*}
+
+\pagestyle{fancy}
+\fancyhf{}
+
+%--Remove space between listed items
+\setlist{nolistsep} 
+
+\setlength{\columnseprule}{0.5pt}
+\def\columnseprulecolor{\color{black}}
+
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+%--Textfarben
+\definecolor{dgreen}{RGB}{0,100,0}
+\definecolor{bblue}{RGB}{0,0,200}
+\definecolor{rred}{RGB}{100,0,0}
+
+%--Farbboxen für Titel
+\definecolor{NavyBlue}{RGB}{255,100,0}
+\setkomafont{section}{\color{white}%
+    \bfseries\large 
+    \vspace{-8pt}
+    \begin{tikzpicture}[overlay]
+    \draw[fill=red!70] (-2pt,-4pt) rectangle
+    (\linewidth,12pt);
+    \end{tikzpicture}}
+
+\setkomafont{subsection}{\color{white}%
+    \bfseries\normalsize
+    \vspace{-5pt}
+    \begin{tikzpicture}[overlay]
+    \draw[fill=blue!40] (-2pt,-4pt) rectangle
+    (\linewidth,12pt);
+    \end{tikzpicture}}
+
+\setkomafont{subsubsection}{\color{white}%
+    \bfseries\normalsize
+    \vspace{-5pt}
+    \begin{tikzpicture}[overlay]
+    \draw[fill=blue!20] (-2pt,-4pt) rectangle
+    (\linewidth,12pt);
+    \end{tikzpicture}}
+
+\setkomafont{paragraph}{\color{white}%
+    \bfseries\footnotesize
+    \begin{tikzpicture}[overlay]
+    \draw[fill=blue!100] (-2pt,-4pt) rectangle
+    (\linewidth,12.4pt);
+    \end{tikzpicture}}
+
+\setkomafont{subparagraph}{\color{white}%
+    \bfseries\footnotesize
+    \begin{tikzpicture}[overlay]
+    \draw[fill=blue!20] (-2pt,-4pt) rectangle
+    (\linewidth,12.4pt);
+    \end{tikzpicture}}
+
+\titlespacing*{\section}
+{0pt}{1 ex}{1 ex}
+\titlespacing*{\subsection}
+{0pt}{1 ex}{1 ex}
+\titlespacing*{\subsubsection}
+{0pt}{1 ex}{1 ex}
+
+\pagestyle{fancy}
+\fancyhf{}
+
+\usepackage{enumitem}
+\setlist{nolistsep} %remove space between listed items
+
+\lhead{ETHZ BSc D-MAVT}
+\chead{Zusammenfassung Thermodynamik I}
+\rhead{Version \today}
+\lfoot{Autor: Peter Breuer}
+\rfoot{\thepage}
+
+\setlength{\columnseprule}{0.5pt}
+\def\columnseprulecolor{\color{black}}
+
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+\begin{document}
+
+\begin{multicols*}{3}
+
+\input{Abschnitte/01_konzepte_definitionen.tex}
+\input{Abschnitte/02_kin_gastheorie.tex}
+\vfill\null
+\columnbreak
+\input{Abschnitte/03_erster_hs.tex}
+\input{Abschnitte/04_polytrope_aenderungen.tex}
+\input{Abschnitte/05_zustandsdaten.tex}
+\vfill\null
+\columnbreak
+\input{Abschnitte/06_erster_hs_offen.tex}
+\vfill\null
+\columnbreak
+\input{Abschnitte/07_zweiter_hs.tex}
+\vfill\null
+\columnbreak
+\input{Abschnitte/08_carnot.tex}
+\input{Abschnitte/09_wirkungsgrad.tex}
+\input{Abschnitte/10_entropie.tex}
+\input{Abschnitte/11_exergie.tex}
+\vfill\null
+\columnbreak
+\section*{Weitere Notizen}
+
+\end{multicols*}
+
+\end{document}

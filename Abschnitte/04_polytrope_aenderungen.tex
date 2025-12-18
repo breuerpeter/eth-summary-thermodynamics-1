@@ -1,0 +1,104 @@
+\section*{Polytrope Zustandsänderungen}
+\subsection*{Ideale Gase}
+\begin{centering}
+$n$: Polytropenkoeffizient\\
+\smallbreak
+\boxed{\begin{aligned}
+    pV^n&=\text{konst.}\\
+    \frac{T_2}{T_1}&=\left(\frac{p_2}{p_1}\right)^{\frac{n-1}{n}}=\left(\frac{V_1}{V_2}\right)^{n-1}\\ 
+\end{aligned}}\\
+\end{centering}
+\smallbreak
+$|W|\uparrow$ je $\downarrow n$ (weniger steil)
+
+\subsubsection*{Isothermer Prozess ($n=1$)}
+\includegraphics[scale=0.3]{Grafiken/image03.PNG}
+    \vspace{0cm}
+\begin{align*}
+    &T=\text{konst.}\implies pV=\text{konst.}\\
+    &\Delta U=0\implies Q_{12}=W_{12}
+\end{align*}
+\begin{small}
+\boxed{\begin{aligned}
+    W_{12}&=\int_{V_1}^{V_2}p(V)dV=p_1V_1\cdot \text{ln}\left(\frac{V_2}{V_1}\right)=p_1V_1\cdot \text{ln}\left(\frac{p_1}{p_2}\right)\\
+    &=mRT_1\cdot \text{ln}\left(\frac{V_2}{V_1}\right)=mRT_1\cdot \text{ln}\left(\frac{p_1}{p_2}\right)\\
+\end{aligned}}
+\end{small}
+\smallbreak
+Isenthalp = isotherm (ideales Gas)\\
+%\underline{Beweis}
+%\begin{align*}
+%    H&=\text{konst.}\implies U+pV=\text{konst.}\\
+%    \Delta H&=0\implies H_1=H_2\\
+%    dH&=d(U+pV)=dU+d(pV)\\
+%    &=mc_vdT+mRdT=mc_pdT=0\\
+%    \implies dT&=0
+%\end{align*}
+
+\subsubsection*{Isobarer Prozess ($n=0$)}
+\includegraphics[scale=0.3]{Grafiken/image04.PNG}
+\begin{align*}
+    p&=\text{konst.}\implies \frac{T}{V}=\text{konst.}\implies \frac{T_1}{V_1}=\frac{T_2}{V_2}\\
+\end{align*}
+\begin{small}
+\boxed{\begin{aligned}
+    \Delta U&=\Delta H=m\cdot c_p\cdot\Delta T\\
+    W_{12}&=p_1(V_2-V_1)=mp_1(v_2-v_1)=mR(T_2-T_1)\\
+\end{aligned}}
+\end{small}
+
+\subsubsection*{Isochorer Prozess ($n=\infty$)}
+\includegraphics[scale=0.3]{Grafiken/image05.PNG}
+\begin{align*}
+    V&=\text{konst.}\implies \frac{T}{p}=\text{konst.}\implies \frac{T_1}{p_1}=\frac{T_2}{p_2}\\
+\end{align*}
+\begin{center}
+\boxed{\begin{aligned}
+    W_{12}&=0\\
+    \Delta U&=Q_{12}=m(u_2-u_1)\\
+    Q_{12}&=mc_v(T_2-T_1)
+\end{aligned}}
+\end{center}
+
+\vfill\null
+\columnbreak
+
+\subsubsection*{Isentroper Prozess ($n= \kappa$)}
+\includegraphics[scale=0.3]{Grafiken/image06.PNG}
+\smallbreak
+Isentrop: adiabat und reversibel
+\begin{center}
+\boxed{\begin{aligned}
+n&=\kappa =\frac{c_p}{c_v},\ c_p=c_v+R\\
+Q_{12}&=0\implies \Delta U=-W_{12}\\
+&=m(u_1-u_2)=mc_v(T_1-T_2)\\
+&=\frac{p_1V_1^{\kappa}}{1-\kappa}(V_2^{1-\kappa}-V_1^{1-\kappa})\\
+&=\frac{p_1V_1^{\kappa}}{1-\kappa}\left(\frac{p1}{p2}^{\frac{1-\kappa}{\kappa}}-1\right)\\
+S&=\text{konst.}\implies pV^{\kappa}=\text{konst.}\\
+TV^{\kappa -1}&=\text{konst.},\ p^{1-\kappa}T^{\kappa}=\text{konst.}\\
+    \overline{c}_v&=\frac{\overline{R}}{\kappa-1},\ \overline{c}_p=\frac{\overline{R}\cdot\kappa}{\kappa-1}\\
+    \overline{w}&=\overline{c}_v(T_1-T_2)=\frac{1}{\kappa-1}(p_1\overline{v}_1-p_2\overline{v}_2)
+\end{aligned}}
+\end{center}
+
+
+\subsubsection*{Allgemeiner Prozess ($n\neq 1$)}
+\includegraphics[scale=0.3]{Grafiken/image07.PNG}
+\begin{center}
+   \boxed{\begin{aligned}
+    pV^n&=\text{konst.}\\
+    T^np^{1-n}&=\text{konst.},\ Tv^{n-1}=\text{konst.}\\
+    W_{12}&=\frac{mR}{1-n}(T_2-T_1)=\frac{p_2V_2-p_1V_1}{1-n}\\
+    &=\frac{p_1V_1^n}{1-n}(V_2^{1-n}-V_1^{1-n})\\
+\end{aligned}} 
+\end{center}
+
+
+\subsection*{Reale Gase}
+\begin{itemize}
+    \item Allgemein: $\Delta U=m(u_2-u_1)=m(c_{v2}T_2-c_{v1}T_1)$
+    \item Isotherm: $\Delta U=Q-W\Longleftrightarrow W=Q-\Delta U$
+    \item Isobar: $W_{12}=p_1(V_2-V_1)=mp_1(v_2-v_1)$
+    \item Isochor: $W_{12}=0$
+    \item Isentrop/adiabat: $\Delta Q=0$
+\end{itemize}
